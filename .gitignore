@@ -1,0 +1,17 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+*.swo
+.ipynb_checkpoints/
+.DS_Store
+vectordb/
+*.log
+.env
+.env.*
+!.env.example
+.env
+.env.*
+!.env.example
